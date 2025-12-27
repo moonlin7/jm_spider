@@ -1,0 +1,113 @@
+{
+  "url": "https://www.mxbc.com/",
+  "domain": "mxbc.com",
+  "extracted_fields": {
+    "hotline_400": [
+      "400-060-8888",
+      "400-700-6146"
+    ],
+    "icp": [
+      "ICP备13006352号"
+    ],
+    "company_name": [
+      "平台和公司",
+      "为蜜雪冰城股份有限公司",
+      "平台及公司",
+      "蜜雪冰城股份限公司",
+      "蜜雪冰城股份有限公司"
+    ],
+    "anti_fraud_statement": [
+      "www.mxbc.com"
+    ]
+  },
+  "evidences": [
+    {
+      "field": "hotline_400",
+      "value": "400-060-8888",
+      "source_url": "https://www.mxbc.com/",
+      "snippet": "闻\n企业动态\n党建动态\n媒体报道\n社会责任\n产业助农\n科研支持\n社会公益\n投资者关系\n财务信息\n招股文件\n公告与通函\n企业管治\nESG/可持续发展\n投资者日历\n400-060-8888\n官方唯一加盟热线\n首页\n关于蜜雪\n品牌故事\n发展历程\n品牌实力\n企业文化\n廉洁合规\n加入我们\n雪王百科\n雪王简介\n雪王新鲜事\n雪王剧场\n雪王周边\n加盟门店\n加",
+      "fetched_at": 1766739788.8570588,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "hotline_400",
+      "value": "400-700-6146",
+      "source_url": "https://www.mxbc.com/",
+      "snippet": "8\n周一到周日(法定节假日除外)\n上班时间：9:00--18:00\n河南省郑州市金水区郑东新区动力南路圃田西路交叉口东南角蜜雪冰城东区办公楼A座\n服务监督热线\n400-700-6146\n加盟申请/企业合作申请\n扫描上方二维码，在“蜜雪合作中心”\n随时掌握申请进度\n投诉建议反馈\n扫描上方二维码，提交投诉建议\n产品\n供应链\n招商\n官方唯一加盟热线",
+      "fetched_at": 1766739788.857074,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "icp",
+      "value": "ICP备13006352号",
+      "source_url": "https://www.mxbc.com/",
+      "snippet": "地址\n河南省郑州市金水区郑东新区动力南路圃田西路交叉口东南角蜜雪冰城东区办公楼A座\n网站地图\n|\n隐私政策\n|\n法律声明\n© 2020 蜜雪冰城股份有限公司\n豫ICP备13006352号-3",
+      "fetched_at": 1766739788.8572094,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "平台和公司",
+      "source_url": "https://www.mxbc.com/",
+      "snippet": "支持\n社会公益\n投资者关系\n财务信息\n招股文件\n公告与通函\n企业管治\nESG/可持续发展\n投资者日历\n严正声明\n“蜜雪冰城”未曾委托、授权或许可任何个人、网站、平台和公司以“蜜雪冰城”品牌的名义进行招商和加盟宣传，在中国与“蜜雪冰城”有关的信息请认准唯一官方网站：www.mxbc.com及唯一招商加盟热线:400-060-888",
+      "fetched_at": 1766739788.8574023,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "为蜜雪冰城股份有限公司",
+      "source_url": "https://www.mxbc.com/",
+      "snippet": "名义进行招商和加盟宣传，在中国与“蜜雪冰城”有关的信息请认准唯一官方网站：www.mxbc.com及唯一招商加盟热线:400-060-8888。\n“蜜雪冰城”\n为蜜雪冰城股份有限公司（以下简称“我司”）旗下的一个以经营新鲜冰淇淋·茶饮为主的全球饮品连锁品牌，且我司是\n“蜜雪冰城”\n等相关商标的专有权利人。\n近期，我司发现在互联网上出现了假冒",
+      "fetched_at": 1766739788.8574054,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "平台及公司",
+      "source_url": "https://www.mxbc.com/",
+      "snippet": "牌均与我司无关。\n2.蜜雪冰城唯一官方网站：www.mxbc.com及唯一招商加盟热线：400-060-8888。除此之外，我司未曾委托任何其他第三方快招网站、平台及公司对\n“蜜雪冰城”\n品牌进行招商宣传。\n3.蜜雪冰城工作人员\n官方企业微信\n，认准双认证：蜜雪冰城的\n官方企业认证+工作人员实名认证。\n希望广大消费者及加盟商客户",
+      "fetched_at": 1766739788.8574088,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "蜜雪冰城股份限公司",
+      "source_url": "https://www.mxbc.com/",
+      "snippet": "提高警惕，理性判断各类消息，谨防上当受骗。对于仿冒者冒用\n“蜜雪冰城”\n的名义进行虚假招商、借机引流的行为，我司保留追究仿冒者相关法律责任的权利。\n特此声明！\n蜜雪冰城股份限公司\n2025年9月20日\n已知晓\n获取加盟资料\n让全球每个人享受高质平价的美味\n自1997年创立以来，始终坚持高质平价原则的新鲜冰淇淋与茶饮全球连锁品牌。\n致力于",
+      "fetched_at": 1766739788.857412,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "蜜雪冰城股份有限公司",
+      "source_url": "https://www.mxbc.com/",
+      "snippet": "义进行招商和加盟宣传，在中国与“蜜雪冰城”有关的信息请认准唯一官方网站：www.mxbc.com及唯一招商加盟热线:400-060-8888。\n“蜜雪冰城”\n为蜜雪冰城股份有限公司（以下简称“我司”）旗下的一个以经营新鲜冰淇淋·茶饮为主的全球饮品连锁品牌，且我司是\n“蜜雪冰城”\n等相关商标的专有权利人。\n近期，我司发现在互联网上出现了假冒",
+      "fetched_at": 1766739788.8574162,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "anti_fraud_statement",
+      "value": "www.mxbc.com",
+      "source_url": "",
+      "snippet": "投资者日历\n严正声明\n“蜜雪冰城”未曾委托、授权或许可任何个人、网站、平台和公司以“蜜雪冰城”品牌的名义进行招商和加盟宣传，在中国与“蜜雪冰城”有关的信息请认准唯一官方网站：www.mxbc.com及唯一招商加盟热线:400-060-8888。\n“蜜雪冰城”\n为蜜雪冰城股份有限公司（以下简称“我司”）旗下的一个以经营新鲜冰淇淋·茶饮为主的全球饮品连锁品牌，",
+      "fetched_at": 1766739788.8575568,
+      "extractor": "unique_statement_match",
+      "dom_path": null
+    }
+  ],
+  "penalty_hits": [
+    "招商加盟"
+  ],
+  "strong_statements": [
+    "www.mxbc.com"
+  ],
+  "regional": false
+}

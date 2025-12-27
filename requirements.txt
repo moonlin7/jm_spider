@@ -1,0 +1,5 @@
+pytest
+# Optional for training
+scikit-learn
+joblib
+crawl4ai

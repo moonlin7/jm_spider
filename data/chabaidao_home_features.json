@@ -1,0 +1,37 @@
+{
+  "url": "https://www.chabaidao.com/",
+  "domain": "chabaidao.com",
+  "extracted_fields": {
+    "company_name": [
+      "茶百道品牌由四川恒盛合美餐饮管理有限公司"
+    ],
+    "anti_fraud_statement": [
+      "www.chabaidao.com"
+    ]
+  },
+  "evidences": [
+    {
+      "field": "company_name",
+      "value": "茶百道品牌由四川恒盛合美餐饮管理有限公司",
+      "source_url": "https://www.chabaidao.com/",
+      "snippet": "茶百道官方网站示例快照\n茶百道官方网站\n茶百道品牌由四川恒盛合美餐饮管理有限公司运营，官方渠道提示：唯一官方网站域名：www.chabaidao.com。\n防诈骗声明：请认准以上域名及品牌商标，谨防任何假冒招商/加盟信息。",
+      "fetched_at": 1766739784.355385,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "anti_fraud_statement",
+      "value": "www.chabaidao.com",
+      "source_url": "",
+      "snippet": "茶百道官方网站示例快照\n茶百道官方网站\n茶百道品牌由四川恒盛合美餐饮管理有限公司运营，官方渠道提示：唯一官方网站域名：www.chabaidao.com。\n防诈骗声明：请认准以上域名及品牌商标，谨防任何假冒招商/加盟信息。",
+      "fetched_at": 1766739784.3555205,
+      "extractor": "unique_statement_match",
+      "dom_path": null
+    }
+  ],
+  "penalty_hits": [],
+  "strong_statements": [
+    "www.chabaidao.com"
+  ],
+  "regional": false
+}

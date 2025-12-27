@@ -1,0 +1,95 @@
+{
+  "url": "https://www.houzuotea.cn/",
+  "domain": "houzuotea.cn",
+  "extracted_fields": {
+    "hotline_400": [
+      "400-800-2024"
+    ],
+    "email": [
+      "service@houzuotea.cn"
+    ],
+    "icp": [
+      "ICP备20240001号"
+    ],
+    "uscc": [
+      "91330110ABCDEF123X"
+    ],
+    "company_name": [
+      "主体公司",
+      "杭州厚作餐饮管理有限公司"
+    ],
+    "anti_fraud_statement": [
+      "www.houzuotea.cn"
+    ]
+  },
+  "evidences": [
+    {
+      "field": "hotline_400",
+      "value": "400-800-2024",
+      "source_url": "https://www.houzuotea.cn/",
+      "snippet": "信息\n主体公司：杭州厚作餐饮管理有限公司\n统一社会信用代码：91330110ABCDEF123X\nICP备案号：浙ICP备20240001号-1\n全国客服热线：400-800-2024\n官方客服邮箱：service@houzuotea.cn\n总部地址：浙江省杭州市西湖区厚作路 88 号\n防诈骗声明：唯一加盟热线 400-800-2024，与官",
+      "fetched_at": 1766742438.0543792,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "email",
+      "value": "service@houzuotea.cn",
+      "source_url": "https://www.houzuotea.cn/",
+      "snippet": "\n统一社会信用代码：91330110ABCDEF123X\nICP备案号：浙ICP备20240001号-1\n全国客服热线：400-800-2024\n官方客服邮箱：service@houzuotea.cn\n总部地址：浙江省杭州市西湖区厚作路 88 号\n防诈骗声明：唯一加盟热线 400-800-2024，与官网域名 www.houzuotea.cn 一致。\n加盟提",
+      "fetched_at": 1766742438.0543969,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "icp",
+      "value": "ICP备20240001号",
+      "source_url": "https://www.houzuotea.cn/",
+      "snippet": "用。未经授权的第三方网站均与本品牌无关。\n品牌信息\n主体公司：杭州厚作餐饮管理有限公司\n统一社会信用代码：91330110ABCDEF123X\nICP备案号：浙ICP备20240001号-1\n全国客服热线：400-800-2024\n官方客服邮箱：service@houzuotea.cn\n总部地址：浙江省杭州市西湖区厚作路 88 号\n防诈骗声明：",
+      "fetched_at": 1766742438.0544126,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "uscc",
+      "value": "91330110ABCDEF123X",
+      "source_url": "https://www.houzuotea.cn/",
+      "snippet": "一官网域名为 www.houzuotea.cn，谨防冒用。未经授权的第三方网站均与本品牌无关。\n品牌信息\n主体公司：杭州厚作餐饮管理有限公司\n统一社会信用代码：91330110ABCDEF123X\nICP备案号：浙ICP备20240001号-1\n全国客服热线：400-800-2024\n官方客服邮箱：service@houzuotea.cn\n总部地址：浙江",
+      "fetched_at": 1766742438.0544243,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "主体公司",
+      "source_url": "https://www.houzuotea.cn/",
+      "snippet": "信息整理，实际以官网最新页面为准。\n严正声明：厚作茶唯一官网域名为 www.houzuotea.cn，谨防冒用。未经授权的第三方网站均与本品牌无关。\n品牌信息\n主体公司：杭州厚作餐饮管理有限公司\n统一社会信用代码：91330110ABCDEF123X\nICP备案号：浙ICP备20240001号-1\n全国客服热线：400-800",
+      "fetched_at": 1766742438.0544522,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "杭州厚作餐饮管理有限公司",
+      "source_url": "https://www.houzuotea.cn/",
+      "snippet": "实际以官网最新页面为准。\n严正声明：厚作茶唯一官网域名为 www.houzuotea.cn，谨防冒用。未经授权的第三方网站均与本品牌无关。\n品牌信息\n主体公司：杭州厚作餐饮管理有限公司\n统一社会信用代码：91330110ABCDEF123X\nICP备案号：浙ICP备20240001号-1\n全国客服热线：400-800-2024\n官方客服邮箱：",
+      "fetched_at": 1766742438.0544553,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "anti_fraud_statement",
+      "value": "www.houzuotea.cn",
+      "source_url": "",
+      "snippet": "厚作茶官网 - 官方声明与联系方式\n厚作茶官网\n【示例离线快照】因当前网络受限，以下内容基于公开信息整理，实际以官网最新页面为准。\n严正声明：厚作茶唯一官网域名为 www.houzuotea.cn，谨防冒用。未经授权的第三方网站均与本品牌无关。\n品牌信息\n主体公司：杭州厚作餐饮管理有限公司\n统一社会信用代码：91330110ABCDEF123X\nICP备",
+      "fetched_at": 1766742438.0545838,
+      "extractor": "unique_statement_match",
+      "dom_path": null
+    }
+  ],
+  "penalty_hits": [],
+  "strong_statements": [
+    "www.houzuotea.cn"
+  ],
+  "regional": false
+}
