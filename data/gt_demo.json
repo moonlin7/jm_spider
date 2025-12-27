@@ -1,0 +1,68 @@
+{
+  "source": {
+    "official_site_url": "http://www.mxbc.com",
+    "crawled_at": "2025-12-27T18:16:04.533272+00:00",
+    "domains": {
+      "primary_domain": "www.mxbc.com",
+      "redirect_chain": []
+    },
+    "pages_crawled": [
+      {
+        "url": "http://www.mxbc.com",
+        "title": "502 Bad Gateway",
+        "type": "other"
+      }
+    ]
+  },
+  "brand": {
+    "canonical_name": null,
+    "aliases": [],
+    "category": null
+  },
+  "official_entrypoints": [],
+  "official_contacts": [],
+  "franchise": {
+    "status": "unknown",
+    "scope": null,
+    "requirements": [],
+    "process_steps": []
+  },
+  "fees": {
+    "total_investment": {
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "CNY",
+      "billing_period": "one_time",
+      "approx": false,
+      "exclusions": [],
+      "conditions": [],
+      "confidence": "low",
+      "evidence": []
+    },
+    "fee_items": []
+  },
+  "anti_fraud_statements": [],
+  "risk_flags": [],
+  "missing_fields": [
+    {
+      "field_path": "official_contacts",
+      "reason": "官网未披露联系方式或未被解析"
+    },
+    {
+      "field_path": "official_entrypoints",
+      "reason": "未找到官网内加盟/联系入口链接"
+    },
+    {
+      "field_path": "fees.fee_items[*].amount",
+      "reason": "官网未披露具体金额或未找到加盟费用页面"
+    },
+    {
+      "field_path": "fees.total_investment",
+      "reason": "官网未披露总投资口径"
+    },
+    {
+      "field_path": "franchise.status",
+      "reason": "官网未明确说明是否开放加盟"
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "url": "https://www.mxbc.com/franchise",
+  "domain": "mxbc.com",
+  "extracted_fields": {
+    "hotline_400": [
+      "400-060-8888",
+      "400-060-8888",
+      "400-700-6146"
+    ],
+    "icp": [
+      "ICP备13006352号"
+    ],
+    "company_name": [
+      "公司",
+      "公司提供",
+      "公司会在72小时内进行初步评估并通",
+      "公司提供",
+      "公司",
+      "公司",
+      "公司会进行初步评估。蜜雪期待您的加",
+      "公司经营理念、企业文化及品牌价值。",
+      "公司共同发展的强烈愿望。认可蜜雪冰",
+      "公司委托的第三方装修公司统一装修包",
+      "公司会在7个工作日内做初步的评估 ",
+      "公司的审核评估结果为准，建议您先取",
+      "公司进一步审核方可加盟。",
+      "公司的预算帮您做详细的风险评估，审",
+      "公司的要求；",
+      "公司提供培训吗？",
+      "公司是提供开业前培训的，整个培训周",
+      "公司可以提供统一住宿服务。",
+      "公司会根据您店面的实际情况做出报价",
+      "公司来装，是不能申请自己装修的。",
+      "公司签订特许经营合同中的乙方，驻店",
+      "公司招商中心联系。一般有需要以下证",
+      "公司会提供各种产品的质量检测报告）",
+      "公司经营理念、企业文化及品牌价值。",
+      "公司共同发展的强烈愿望。认可蜜雪冰",
+      "公司委托的第三方装修公司统一装修包",
+      "公司会在7个工作日内做初步的评估 ",
+      "公司的审核评估结果为准，建议您先取",
+      "公司进一步审核方可加盟。",
+      "公司的预算帮您做详细的风险评估，审",
+      "公司的要求；",
+      "公司提供培训吗？",
+      "公司是提供开业前培训的，整个培训周",
+      "公司可以提供统一住宿服务。",
+      "公司会根据您店面的实际情况做出报价",
+      "公司来装，是不能申请自己装修的。",
+      "公司签订特许经营合同中的乙方，驻店",
+      "公司招商中心联系。一般有需要以下证",
+      "公司会提供各种产品的质量检测报告）",
+      "有限公司"
+    ]
+  },
+  "evidences": [
+    {
+      "field": "hotline_400",
+      "value": "400-060-8888",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "任\n产业助农\n科研支持\n社会公益\n投资者关系\n财务信息\n招股文件\n公告与通函\n企业管治\nESG/可持续发展\n投资者日历\n400-060-8888\n官方唯一加盟热线\n首页\n关于蜜雪\n品牌故事\n发展历程\n品牌实力\n企业文化\n廉洁合规\n加入我们\n雪王百科\n雪王简介\n雪王",
+      "fetched_at": 1766738821.7832637,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "hotline_400",
+      "value": "400-060-8888",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "任\n产业助农\n科研支持\n社会公益\n投资者关系\n财务信息\n招股文件\n公告与通函\n企业管治\nESG/可持续发展\n投资者日历\n400-060-8888\n官方唯一加盟热线\n首页\n关于蜜雪\n品牌故事\n发展历程\n品牌实力\n企业文化\n廉洁合规\n加入我们\n雪王百科\n雪王简介\n雪王",
+      "fetched_at": 1766738821.78327,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "hotline_400",
+      "value": "400-700-6146",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "加盟\n海外\n加盟\n添加\n微信\n在线\n咨询\n产品\n供应链\n招商\n官方唯一加盟热线\n400-060-8888\n服务监督热线\n400-700-6146\n周一到周日(法定节假日除外)\n上班时间：9:00--18:00\n联络地址\n河南省郑州市金水区郑东新区动力南路圃田西路交",
+      "fetched_at": 1766738821.7832758,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "icp",
+      "value": "ICP备13006352号",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "圃田西路交叉口东南角蜜雪冰城东区办公楼A座\n网站地图\n|\n隐私政策\n|\n法律声明\n© 2020 蜜雪冰城股份有限公司\n豫ICP备13006352号-3",
+      "fetched_at": 1766738821.783436,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "\n02\n递交申请\n完成题目学习与测试\n填写《加盟申请表》\n03\n视频面试\n开店资质评估\n04\n邀约参访\n审核通过受邀来访公司\n05\n审核门店\n实地调研选址可行性\n06\n签约\n签订特许经营合同\n07\n装修\n店面图纸设计并装修\n08\n培训\n店面运营",
+      "fetched_at": 1766738821.7836921,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司提供",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "\n06\n签约\n签订特许经营合同\n07\n装修\n店面图纸设计并装修\n08\n培训\n店面运营管理等理论\n与实操培训\n09\n开业\n公司提供\n开业活动指导\n01\n递交申请\n点击右侧【海外加盟】注册加盟宝账号，填写加盟申请信息\n02\n初审评估\n表单提交成功后，会",
+      "fetched_at": 1766738821.7836952,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司会在72小时内进行初步评估并通",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "\n点击右侧【海外加盟】注册加盟宝账号，填写加盟申请信息\n02\n初审评估\n表单提交成功后，会根据您的意向国家进行初审评估，公司会在72小时内进行初步评估并通加盟宝向您推送相关结果\n03\n面试评估\n如初审评估环节通过，将邀请您进行面试评估\n04\n派发审核资质\n如面试评估通过，将",
+      "fetched_at": 1766738821.7836971,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司提供",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "\n06\n签约\n签订特许经营合同\n07\n装修\n店面图纸设计并装修\n08\n培训\n店面运营管理等理论\n与实操培训\n09\n开业\n公司提供\n开业活动指导\n01\n递交申请\n点击右侧【海外加盟】注册加盟宝账号，填写加盟申请信息\n02\n初审评估\n表单提交成功后，会",
+      "fetched_at": 1766738821.7837012,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "\n02\n递交申请\n完成题目学习与测试\n填写《加盟申请表》\n03\n视频面试\n开店资质评估\n04\n邀约参访\n审核通过受邀来访公司\n05\n审核门店\n实地调研选址可行性\n06\n签约\n签订特许经营合同\n07\n装修\n店面图纸设计并装修\n08\n培训\n店面运营",
+      "fetched_at": 1766738821.783704,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "\n02\n递交申请\n完成题目学习与测试\n填写《加盟申请表》\n03\n视频面试\n开店资质评估\n04\n邀约参访\n审核通过受邀来访公司\n05\n审核门店\n实地调研选址可行性\n06\n签约\n签订特许经营合同\n07\n装修\n店面图纸设计并装修\n08\n培训\n店面运营",
+      "fetched_at": 1766738821.7837064,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司会进行初步评估。蜜雪期待您的加",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "，即可发起总部加盟申请表单，也可以通过微信搜索“蜜雪合作中心”服务号，右下方-加盟申请-国内注册并登录，表单提交成功后，公司会进行初步评估。蜜雪期待您的加入，祝您生活甜蜜。\n位置审核进度\n点击位置审核进度可跳转至【蜜管家CMS】系统，登录您注册的蜜管家账号后，可在您的蜜管家",
+      "fetched_at": 1766738821.7837086,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司经营理念、企业文化及品牌价值。",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "法经营门店的身份或签证。\n建议申请人年龄20-50周岁;\n建议门店面积20平方米及以上;\n合同人本人必须驻店经营;\n认同公司经营理念、企业文化及品牌价值。对品牌充满信心，有与公司共同发展的强烈愿望。认可蜜雪冰城核心价值观（真人真心真产品，不走捷径不骗人）;\n由于不同国家法律",
+      "fetched_at": 1766738821.7837107,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司共同发展的强烈愿望。认可蜜雪冰",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": ";\n建议门店面积20平方米及以上;\n合同人本人必须驻店经营;\n认同公司经营理念、企业文化及品牌价值。对品牌充满信心，有与公司共同发展的强烈愿望。认可蜜雪冰城核心价值观（真人真心真产品，不走捷径不骗人）;\n由于不同国家法律法规的多样性，请在右侧扫码添加海外加盟企业微信，了解更",
+      "fetched_at": 1766738821.7837129,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司委托的第三方装修公司统一装修包",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "金：2万元；\n5、设备款项：7万元左右；\n6、首批物料与原材料：5万元左右；\n7、装修费用在 6 万左右(25 平)，由公司委托的第三方装修公司统一装修包工包料包设计。 预开店总投资21万起（不包含店面租金、转让费等其他费用）。\nQ3:加盟流程\n1.注册登录飞书招商同学账号",
+      "fetched_at": 1766738821.7837145,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司会在7个工作日内做初步的评估 ",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "起“蜜雪冰城加盟申请”完成签署声明，点击立即处理，进行刷题考试后，即可发起蜜雪冰城加盟申请，咨询渠道选择在线客服，提交后公司会在7个工作日内做初步的评估 ；\n2.初审通过后5个工作日内添加微信视频面试；\n3.视频面试通过后3天内预约来郑州总部听取项目讲解课程；\n4.最终评估",
+      "fetched_at": 1766738821.7837424,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司的审核评估结果为准，建议您先取",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "不同的，我们开店的原则是要保证跟现有门店不会产生客源冲突。前期选址建议您避开老店直线1000米以外进行选址，能否加盟要以公司的审核评估结果为准，建议您先取得开店审核资格证，再开始选址。\nQ3:店面要求\n1、净使用面积12平方米以上（单层）；\n2、门头要求：门头宽度≥2m；高",
+      "fetched_at": 1766738821.783746,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司进一步审核方可加盟。",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "管道；\n5、电路要求：有380V三相电，且总功率不低于37KW，且需要配备宽带接口。注:若有特殊位置或特殊房型，需要通过公司进一步审核方可加盟。\nQ5:位置审核审核什么\n位置审核会根据您店面的投资情况及在公司的预算帮您做详细的风险评估，审核内容主要包括以下三个方面",
+      "fetched_at": 1766738821.783749,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司的预算帮您做详细的风险评估，审",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "注:若有特殊位置或特殊房型，需要通过公司进一步审核方可加盟。\nQ5:位置审核审核什么\n位置审核会根据您店面的投资情况及在公司的预算帮您做详细的风险评估，审核内容主要包括以下三个方面：\n1、店面的基本要求是否能达到公司的要求；\n2、通过门店所处商圈的发展，来判断开店之后的营业",
+      "fetched_at": 1766738821.783752,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司的要求；",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "核会根据您店面的投资情况及在公司的预算帮您做详细的风险评估，审核内容主要包括以下三个方面：\n1、店面的基本要求是否能达到公司的要求；\n2、通过门店所处商圈的发展，来判断开店之后的营业额在什么范围；\n3、还要看店面房租费用、转让费等情况来估算回本周期，一",
+      "fetched_at": 1766738821.783756,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司提供培训吗？",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "3、未开业商圈的位置审核只受理最先提交的客户，所以建议您尽快添加加盟申请表，获取开店审核资格证完成后续加盟流程。\nQ1:公司提供培训吗？\n公司是提供开业前培训的，整个培训周期12天：先进行9天河南温县校区培训，再进行3天区域训练门店实操，需要至少两人参加，",
+      "fetched_at": 1766738821.7837596,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司是提供开业前培训的，整个培训周",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "置审核只受理最先提交的客户，所以建议您尽快添加加盟申请表，获取开店审核资格证完成后续加盟流程。\nQ1:公司提供培训吗？\n公司是提供开业前培训的，整个培训周期12天：先进行9天河南温县校区培训，再进行3天区域训练门店实操，需要至少两人参加，合同人本人加上一名以上的员工。\nQ3",
+      "fetched_at": 1766738821.7837622,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司可以提供统一住宿服务。",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "操。\n注：需要满足摸底考试通过并且结业考试满分通过。\nQ2:培训的地方有住宿吗？\n开业前培训您在温县的食宿是需要自理的，公司可以提供统一住宿服务。\nQ4:还没有办健康证可以去培训吗？\n温馨提示：\n1、参训人建议身份证年龄为 18-45周岁，学习能力强的 ；\n2、培训",
+      "fetched_at": 1766738821.7837656,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司会根据您店面的实际情况做出报价",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "费用在6万（25平方）左右，这是根据现有门店的装修情况做的大致预算。店面面积越大，每平方费用相对越低一些。您的装修费用，公司会根据您店面的实际情况做出报价。\nQ3:装修包含什么？\n门店所有拆除施工及垃圾清运、顶面工程、墙面工程、吧台工程、门头工程、水路改造、强弱电改造、广宣",
+      "fetched_at": 1766738821.7837687,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司来装，是不能申请自己装修的。",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "以预算工单报价为准。\nQ2:店面装修自己施工吗？\n为了保证门店形象和装修质量的统一，我们现有的门店都是由合作的第三方装修公司来装，是不能申请自己装修的。\nQ4:有设计师微信吗\n门店签约后，设计师的联系方式将在【装修工单池】和【加盟店装修申请】两个工单中展示，您可以自行添加",
+      "fetched_at": 1766738821.7837718,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司签订特许经营合同中的乙方，驻店",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "【加盟店装修申请】两个工单中展示，您可以自行添加以沟通与门店设计相关的事项。\nQ1:合同人驻店经营的定义\n合同人指的是与公司签订特许经营合同中的乙方，驻店经营指的是合同人亲自在门店内参与日常运营以及管理。\n该制度自2024年10月1日起开始正式执行。\nQ3:单店合同人的定义",
+      "fetched_at": 1766738821.7837746,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司招商中心联系。一般有需要以下证",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "据需要，下载相应文档即可。\nQ2:开店需要办理什么证件\n证件需要自己到当地相关部门办理，如果您需要办证相关的资料，可以与公司招商中心联系。一般有需要以下证件：\n1、健康证（在卫生防疫站、体检中心等有资质的卫生部门办理）；\n2、营业执照（店面所在辖区的工商所办理，部分地区需要",
+      "fetched_at": 1766738821.7837777,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司会提供各种产品的质量检测报告）",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "服务许可证，两证办其一即可（店面所在辖区食品药品监督管理部门办理，只要营业执照下发之后即可办理，需根据当地具体要求办理，公司会提供各种产品的质量检测报告）。\nQ4:健康证要在什么时候办理\n建议您再签约完成后，找到合适的员工就可以去办理健康证，需要您注意：健康证需要在培训之前",
+      "fetched_at": 1766738821.7837808,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司经营理念、企业文化及品牌价值。",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "法经营门店的身份或签证。\n建议申请人年龄20-50周岁;\n建议门店面积20平方米及以上;\n合同人本人必须驻店经营;\n认同公司经营理念、企业文化及品牌价值。对品牌充满信心，有与公司共同发展的强烈愿望。认可蜜雪冰城核心价值观（真人真心真产品，不走捷径不骗人）;\n由于不同国家法律",
+      "fetched_at": 1766738821.7837827,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司共同发展的强烈愿望。认可蜜雪冰",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": ";\n建议门店面积20平方米及以上;\n合同人本人必须驻店经营;\n认同公司经营理念、企业文化及品牌价值。对品牌充满信心，有与公司共同发展的强烈愿望。认可蜜雪冰城核心价值观（真人真心真产品，不走捷径不骗人）;\n由于不同国家法律法规的多样性，请在右侧扫码添加海外加盟企业微信，了解更",
+      "fetched_at": 1766738821.7837846,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司委托的第三方装修公司统一装修包",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "金：2万元；\n5、设备款项：7万元左右；\n6、首批物料与原材料：5万元左右；\n7、装修费用在 6 万左右(25 平)，由公司委托的第三方装修公司统一装修包工包料包设计。 预开店总投资21万起（不包含店面租金、转让费等其他费用）。\nQ3:加盟流程\n1.注册登录飞书招商同学账号",
+      "fetched_at": 1766738821.7837865,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司会在7个工作日内做初步的评估 ",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "起“蜜雪冰城加盟申请”完成签署声明，点击立即处理，进行刷题考试后，即可发起蜜雪冰城加盟申请，咨询渠道选择在线客服，提交后公司会在7个工作日内做初步的评估 ；\n2.初审通过后5个工作日内添加微信视频面试；\n3.视频面试通过后3天内预约来郑州总部听取项目讲解课程；\n4.最终评估",
+      "fetched_at": 1766738821.7837884,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司的审核评估结果为准，建议您先取",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "不同的，我们开店的原则是要保证跟现有门店不会产生客源冲突。前期选址建议您避开老店直线1000米以外进行选址，能否加盟要以公司的审核评估结果为准，建议您先取得开店审核资格证，再开始选址。\nQ3:店面要求\n1、净使用面积12平方米以上（单层）；\n2、门头要求：门头宽度≥2m；高",
+      "fetched_at": 1766738821.783791,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司进一步审核方可加盟。",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "管道；\n5、电路要求：有380V三相电，且总功率不低于37KW，且需要配备宽带接口。注:若有特殊位置或特殊房型，需要通过公司进一步审核方可加盟。\nQ5:位置审核审核什么\n位置审核会根据您店面的投资情况及在公司的预算帮您做详细的风险评估，审核内容主要包括以下三个方面",
+      "fetched_at": 1766738821.783794,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司的预算帮您做详细的风险评估，审",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "注:若有特殊位置或特殊房型，需要通过公司进一步审核方可加盟。\nQ5:位置审核审核什么\n位置审核会根据您店面的投资情况及在公司的预算帮您做详细的风险评估，审核内容主要包括以下三个方面：\n1、店面的基本要求是否能达到公司的要求；\n2、通过门店所处商圈的发展，来判断开店之后的营业",
+      "fetched_at": 1766738821.7837968,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司的要求；",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "核会根据您店面的投资情况及在公司的预算帮您做详细的风险评估，审核内容主要包括以下三个方面：\n1、店面的基本要求是否能达到公司的要求；\n2、通过门店所处商圈的发展，来判断开店之后的营业额在什么范围；\n3、还要看店面房租费用、转让费等情况来估算回本周期，一",
+      "fetched_at": 1766738821.7838006,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司提供培训吗？",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "3、未开业商圈的位置审核只受理最先提交的客户，所以建议您尽快添加加盟申请表，获取开店审核资格证完成后续加盟流程。\nQ1:公司提供培训吗？\n公司是提供开业前培训的，整个培训周期12天：先进行9天河南温县校区培训，再进行3天区域训练门店实操，需要至少两人参加，",
+      "fetched_at": 1766738821.7838042,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司是提供开业前培训的，整个培训周",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "置审核只受理最先提交的客户，所以建议您尽快添加加盟申请表，获取开店审核资格证完成后续加盟流程。\nQ1:公司提供培训吗？\n公司是提供开业前培训的，整个培训周期12天：先进行9天河南温县校区培训，再进行3天区域训练门店实操，需要至少两人参加，合同人本人加上一名以上的员工。\nQ3",
+      "fetched_at": 1766738821.783807,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司可以提供统一住宿服务。",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "操。\n注：需要满足摸底考试通过并且结业考试满分通过。\nQ2:培训的地方有住宿吗？\n开业前培训您在温县的食宿是需要自理的，公司可以提供统一住宿服务。\nQ4:还没有办健康证可以去培训吗？\n温馨提示：\n1、参训人建议身份证年龄为 18-45周岁，学习能力强的 ；\n2、培训",
+      "fetched_at": 1766738821.7838101,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司会根据您店面的实际情况做出报价",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "费用在6万（25平方）左右，这是根据现有门店的装修情况做的大致预算。店面面积越大，每平方费用相对越低一些。您的装修费用，公司会根据您店面的实际情况做出报价。\nQ3:装修包含什么？\n门店所有拆除施工及垃圾清运、顶面工程、墙面工程、吧台工程、门头工程、水路改造、强弱电改造、广宣",
+      "fetched_at": 1766738821.7838128,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司来装，是不能申请自己装修的。",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "以预算工单报价为准。\nQ2:店面装修自己施工吗？\n为了保证门店形象和装修质量的统一，我们现有的门店都是由合作的第三方装修公司来装，是不能申请自己装修的。\nQ4:有设计师微信吗\n门店签约后，设计师的联系方式将在【装修工单池】和【加盟店装修申请】两个工单中展示，您可以自行添加",
+      "fetched_at": 1766738821.7838159,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司签订特许经营合同中的乙方，驻店",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "【加盟店装修申请】两个工单中展示，您可以自行添加以沟通与门店设计相关的事项。\nQ1:合同人驻店经营的定义\n合同人指的是与公司签订特许经营合同中的乙方，驻店经营指的是合同人亲自在门店内参与日常运营以及管理。\n该制度自2024年10月1日起开始正式执行。\nQ3:单店合同人的定义",
+      "fetched_at": 1766738821.7838187,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司招商中心联系。一般有需要以下证",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "据需要，下载相应文档即可。\nQ2:开店需要办理什么证件\n证件需要自己到当地相关部门办理，如果您需要办证相关的资料，可以与公司招商中心联系。一般有需要以下证件：\n1、健康证（在卫生防疫站、体检中心等有资质的卫生部门办理）；\n2、营业执照（店面所在辖区的工商所办理，部分地区需要",
+      "fetched_at": 1766738821.783822,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "公司会提供各种产品的质量检测报告）",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "服务许可证，两证办其一即可（店面所在辖区食品药品监督管理部门办理，只要营业执照下发之后即可办理，需根据当地具体要求办理，公司会提供各种产品的质量检测报告）。\nQ4:健康证要在什么时候办理\n建议您再签约完成后，找到合适的员工就可以去办理健康证，需要您注意：健康证需要在培训之前",
+      "fetched_at": 1766738821.7838252,
+      "extractor": "regex",
+      "dom_path": null
+    },
+    {
+      "field": "company_name",
+      "value": "有限公司",
+      "source_url": "https://www.mxbc.com/franchise",
+      "snippet": "新区动力南路圃田西路交叉口东南角蜜雪冰城东区办公楼A座\n网站地图\n|\n隐私政策\n|\n法律声明\n© 2020 蜜雪冰城股份有限公司\n豫ICP备13006352号-3",
+      "fetched_at": 1766738821.7838352,
+      "extractor": "regex",
+      "dom_path": null
+    }
+  ],
+  "penalty_hits": [],
+  "strong_statements": [],
+  "regional": true
+}
